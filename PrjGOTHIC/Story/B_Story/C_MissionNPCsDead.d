@@ -439,3 +439,41 @@ func int C_SylvioGolemsDead()
 	return TRUE;
 };
 
+func int C_BrutusMeatbugsDead()
+{
+	if(!Npc_IsDead(Meatbug_Brutus1))
+	{
+		return FALSE;
+	};
+	if(!Npc_IsDead(Meatbug_Brutus2))
+	{
+		return FALSE;
+	};
+	if(!Npc_IsDead(Meatbug_Brutus3))
+	{
+		return FALSE;
+	};
+	if(!Npc_IsDead(Meatbug_Brutus4))
+	{
+		return FALSE;
+	};
+	return TRUE;
+};
+
+func int C_LoganSwampsharksDead()
+{
+	if(!Npc_IsDead(MIS_Addon_Swampshark_01))
+	{
+		return FALSE;
+	};
+	if(!Npc_IsDead(MIS_Addon_Swampshark_02))
+	{
+		return FALSE;
+	};
+	if(!Npc_IsDead(MIS_Addon_Swampshark_03))
+	{
+		return FALSE;
+	};
+	return TRUE;
+};
+

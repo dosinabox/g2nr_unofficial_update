@@ -128,7 +128,7 @@ func void Use_PermissionToWearInnosEye()
 	Doc_PrintLine(nDocID,0,"");
 	Doc_PrintLine(nDocID,0,"");
 	Doc_PrintLines(nDocID,0,"Предъявителю этого документа даровано право входа в священные залы монастыря.");
-	Doc_PrintLines(nDocID,0,"Его пожелания, касательно владения Глазом Инноса должны выполняться немедленно.");
+	Doc_PrintLines(nDocID,0,"Его пожелания касательно владения Глазом Инноса должны выполняться немедленно.");
 	Doc_PrintLines(nDocID,0,"Вышеуказанное следует считать действительным вследствие силы моей позиции в качестве властителя этого острова и представителя короля, а также учитывая договор о разделении церкви Инноса во 2 году от Огня.");
 	Doc_PrintLines(nDocID,0,"Я не буду давать никаких дальнейших объяснений и ожидаю неукоснительного выполнения моих указаний.");
 	Doc_PrintLine(nDocID,0,"");
@@ -212,7 +212,7 @@ func void UseCorneliusTagebuch()
 	Doc_Show(nDocID);
 	if(Cornelius_IsLiar == FALSE)
 	{
-		B_LogEntry(TOPIC_RescueBennet,"Этот дневник - доказательство, необходимое для подтверждения невиновности Беннета.");
+		B_LogEntry_Instant(TOPIC_RescueBennet,"Этот дневник - доказательство, необходимое для подтверждения невиновности Беннета.");
 		Cornelius_IsLiar = TRUE;
 	};
 };
@@ -862,11 +862,11 @@ func void Use_MinenAnteil_MIS()
 	{
 		if(!Npc_IsDead(Salandril))
 		{
-			B_LogEntry(TOPIC_MinenAnteileKDF,"Парня, продавшего акции шахт торговцам, зовут Саландрил. Вероятно, я смогу найти его в верхней части Хориниса, если он еще не начал прятаться от правосудия.");
+			B_LogEntry_Instant(TOPIC_MinenAnteileKDF,"Парня, продавшего акции шахт торговцам, зовут Саландрил. Вероятно, я смогу найти его в верхней части Хориниса, если он еще не начал прятаться от правосудия.");
 		}
 		else
 		{
-			B_LogEntry(TOPIC_MinenAnteileKDF,"Парня, продавшего акции шахт торговцам, зовут Саландрил. Он мертв. Мне нужно сообщить это Серпентесу.");
+			B_LogEntry_Instant(TOPIC_MinenAnteileKDF,"Парня, продавшего акции шахт торговцам, зовут Саландрил. Он мертв. Мне нужно сообщить это Серпентесу.");
 			Log_SalandrilIsDead = TRUE;
 		};
 		SC_KnowsProspektorSalandril = TRUE;
@@ -938,7 +938,7 @@ func void Use_RichterKomproBrief()
 	Doc_Show(nDocID);
 	if(SCKnowsRichterKomproBrief == FALSE)
 	{
-		B_LogEntry(TOPIC_RichterLakai,"Интересно, поверит ли Лариус в то, что его ограбили по приказу судьи?");
+		B_LogEntry_Instant(TOPIC_RichterLakai,"Интересно, поверит ли Лариус в то, что его ограбили по приказу судьи?");
 		SCKnowsRichterKomproBrief = TRUE;
 	};
 };

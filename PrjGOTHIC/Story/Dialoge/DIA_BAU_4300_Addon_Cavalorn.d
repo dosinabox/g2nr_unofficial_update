@@ -578,7 +578,7 @@ func void B_Addon_Cavalorn_VatrasBrief()
 		{
 			Log_CreateTopic(TOPIC_City,LOG_MISSION);
 			Log_SetTopicStatus(TOPIC_City,LOG_RUNNING);
-			Log_AddEntry(TOPIC_City," авалорн посоветовал мне купить приличую одежду, чтобы € не выгл€дел слишком подозрительно.");
+			Log_AddEntry(TOPIC_City," авалорн посоветовал мне купить приличную одежду, чтобы € не выгл€дел слишком подозрительно.");
 		};
 	};
 	self.aivar[AIV_PARTYMEMBER] = FALSE;
@@ -866,11 +866,11 @@ func void DIA_Addon_Cavalorn_Triggered_Info()
 func void B_Cavalorn_Triggered_Wohin()
 {
 	AI_Output(self,other,"DIA_Addon_Cavalorn_Triggered_Wohin_08_00");	//—ейчас € снова иду в город. ¬стретимс€ у ¬атраса.
-	AI_StopProcessInfos(self);
-	Npc_ExchangeRoutine(self,"STADT");
 	B_LogEntry(TOPIC_Addon_Ornament,"ќдна из частей орнамента находитс€ у паладинов в верхнем квартале.");
 	MIS_Addon_Cavalorn_GetOrnamentFromPAL = LOG_RUNNING;
 	self.flags = 0;
+	AI_StopProcessInfos(self);
+	Npc_ExchangeRoutine(self,"STADT");
 };
 
 func void DIA_Addon_Cavalorn_Triggered_OBack()
