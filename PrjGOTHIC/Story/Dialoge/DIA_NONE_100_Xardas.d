@@ -975,7 +975,7 @@ func void B_XardasGivesProofForPyrokar()
 	Wld_AssignRoomToGuild("grpbauer01",GIL_NONE);
 	Sekob_RoomFree = TRUE;
 	AI_Output(other,self,"DIA_Xardas_PYROWILLNICHT_15_10");	//Ты доверяешь этому Секобу?
-	AI_Output(self,other,"DIA_Xardas_PYROWILLNICHT_14_11");	//Нет. Но его можно купить и он не будет задавать глупых вопросов. К тому же, этот сундук заперт. Вот ключ.
+	AI_Output(self,other,"DIA_Xardas_PYROWILLNICHT_14_11");	//Нет. Но его можно купить, и он не будет задавать глупых вопросов. К тому же, этот сундук заперт. Вот ключ.
 	CreateInvItems(self,ItKe_CHEST_SEKOB_XARDASBOOK_MIS,1);
 	B_GiveInvItems(self,other,ItKe_CHEST_SEKOB_XARDASBOOK_MIS,1);
 	AI_Output(self,other,"DIA_Xardas_PYROWILLNICHT_14_12");	//Там, среди прочего, есть очень старая книга. Когда Пирокар увидит эту книгу, он поймет, что она от меня.

@@ -578,7 +578,7 @@ func void B_Addon_Cavalorn_VatrasBrief()
 		{
 			Log_CreateTopic(TOPIC_City,LOG_MISSION);
 			Log_SetTopicStatus(TOPIC_City,LOG_RUNNING);
-			Log_AddEntry(TOPIC_City," авалорн посоветовал мне купить приличую одежду, чтобы € не выгл€дел слишком подозрительно.");
+			Log_AddEntry(TOPIC_City," авалорн посоветовал мне купить приличную одежду, чтобы € не выгл€дел слишком подозрительно.");
 		};
 	};
 	self.aivar[AIV_PARTYMEMBER] = FALSE;

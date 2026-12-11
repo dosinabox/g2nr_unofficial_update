@@ -114,7 +114,7 @@ func void DIA_Sylvio_AboutLee_Info()
 {
 	AI_Output(other,self,"DIA_Sylvio_AboutLee_15_00");	//Что ты думаешь о Ли?
 	AI_Output(self,other,"DIA_Sylvio_AboutLee_09_01");	//(слегка иронично) Ох, он хороший боец. Я бы не стал вступать в схватку с ним.
-	AI_Output(self,other,"DIA_Sylvio_AboutLee_09_02");	//(холодно) Если конечно, ее можно было бы избежать.
+	AI_Output(self,other,"DIA_Sylvio_AboutLee_09_02");	//(холодно) Если, конечно, ее можно было бы избежать.
 	self.aivar[AIV_Nerver] += 1;
 	AI_StopProcessInfos(self);
 };
